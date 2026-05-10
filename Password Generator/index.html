@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container"> <header>
+            <h1>Password Generator</h1>
+            <p>Generate a secure password instantly</p>
+        </header>
+
+        <div class="inputBox">
+            <input type="text" id="passBox" placeholder="P4$$w0rd!" readonly>
+            <span class="material-icons" id="copyIcon">content_copy</span>
+        </div>
+
+        <div class="row">
+            <span>Password Length</span>
+            <span id="lengthValue">8</span>
+        </div>
+        <input type="range" min="6" max="30" value="8" id="lengthSlider">
+
+        <div class="settings-grid">
+            <div class="option-row">
+                <label for="upper">Include Uppercase (A-Z)</label>
+                <input type="checkbox" id="upper" data-char-type="upper" checked>
+            </div>
+            <div class="option-row">
+                <label for="lower">Include Lowercase (a-z)</label>
+                <input type="checkbox" id="lower" data-char-type="lower" checked>
+            </div>
+            <div class="option-row">
+                <label for="number">Include Numbers (0-9)</label>
+                <input type="checkbox" id="number" data-char-type="number" checked>
+            </div>
+            <div class="option-row">
+                <label for="symbol">Include Symbols (!@#$)</label>
+                <input type="checkbox" id="symbol" data-char-type="symbol">
+            </div>
+        </div>
+
+        <button type="button" id="genBtn" class="genBtn">Generate Password</button>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

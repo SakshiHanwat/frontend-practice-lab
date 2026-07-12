@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Clone</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="main">
+
+    <!-- Sidebar -->
+
+    <div class="sidebar">
+
+        <div class="nav">
+
+            <div class="nav-option active">
+                <i class="fa-solid fa-house"></i>
+                <a href="#">Home</a>
+            </div>
+
+            <div class="nav-option">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <a href="#">Search</a>
+            </div>
+
+        </div>
+
+        <div class="library">
+
+            <div class="library-header">
+
+                <div class="lib-title">
+                    <img src="./assests/library_icon.png" alt="">
+                    <span>Your Library</span>
+                </div>
+
+                <div class="library-icons">
+                    <i class="fa-solid fa-plus"></i>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </div>
+
+            </div>
+
+            <div class="box">
+                <h4>Create your first playlist</h4>
+                <p>It's easy, we'll help you.</p>
+                <button>Create Playlist</button>
+            </div>
+
+            <div class="box">
+                <h4>Let's find some podcasts to follow</h4>
+                <p>We'll keep you updated on new episodes.</p>
+                <button>Browse Podcasts</button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Main Content -->
+
+    <div class="content">
+
+        <div class="sticky-nav">
+
+            <div class="left">
+                <i class="fa-solid fa-chevron-left"></i>
+                <i class="fa-solid fa-chevron-right"></i>
+            </div>
+
+            <div class="right">
+                <button class="premium">Explore Premium</button>
+
+                <button class="install">
+                    <i class="fa-solid fa-circle-down"></i>
+                    Install App
+                </button>
+
+                <i class="fa-regular fa-user"></i>
+            </div>
+
+        </div>
+
+        <!-- Recently Played -->
+
+        <section>
+
+            <h2>Recently Played</h2>
+
+            <div class="card-container">
+
+                <div class="card">
+                    <img src="./assests/card1img.jpeg" alt="">
+                    <h4>Top 50 Global</h4>
+                    <p>Your daily update of the most played tracks.</p>
+                </div>
+
+                <div class="card">
+                    <img src="./assests/card2img.jpeg" alt="">
+                    <h4>Top Songs India</h4>
+                    <p>Best songs updated everyday.</p>
+                </div>
+
+                <div class="card">
+                    <img src="./assests/card3img.jpeg" alt="">
+                    <h4>Trending Hits</h4>
+                    <p>Popular songs this week.</p>
+                </div>
+
+                <div class="card">
+                    <img src="./assests/card4img.jpeg" alt="">
+                    <h4>Daily Mix</h4>
+                    <p>Listen to your favourite songs.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Trending -->
+
+        <section>
+
+            <h2>Trending Now</h2>
+
+            <div class="card-container">
+
+                <div class="card">
+                    <img src="./assests/card5img.jpeg" alt="">
+                    <h4>Trending 1</h4>
+                    <p>Today's biggest hits.</p>
+                </div>
+
+                <div class="card">
+                    <img src="./assests/card6img.jpeg" alt="">
+                    <h4>Trending 2</h4>
+                    <p>Best tracks for you.</p>
+                </div>
+
+                <div class="card">
+                    <img src="./assests/card7img.jpeg" alt="">
+                    <h4>Trending 3</h4>
+                    <p>Most played songs.</p>
+                </div>
+
+                <div class="card">
+                    <img src="./assests/card8img.jpeg" alt="">
+                    <h4>Trending 4</h4>
+                    <p>Fresh music every day.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section>
+
+            <h2>Featured Charts</h2>
+
+            <div class="card-container">
+
+                <div class="card">
+                    <img src="./assests/card1img.jpeg" alt="">
+                    <h4>Global Top 50</h4>
+                    <p>Most streamed songs worldwide.</p>
+                </div>
+
+                <div class="card">
+                    <img src="./assests/card2img.jpeg" alt="">
+                    <h4>India Top 50</h4>
+                    <p>Top Indian music chart.</p>
+                </div>
+
+                <div class="card">
+                    <img src="./assests/card3img.jpeg" alt="">
+                    <h4>Viral 50</h4>
+                    <p>Trending across the internet.</p>
+                </div>
+
+                <div class="card">
+                    <img src="./assests/card4img.jpeg" alt="">
+                    <h4>New Releases</h4>
+                    <p>Fresh music from artists.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <div style="height:120px;"></div>
+
+    </div>
+
+</div>
+
+<!-- Music Player -->
+
+<div class="music-player">
+
+    <div class="player-left">
+
+        <img src="./assests/card1img.jpeg" alt="">
+
+        <div>
+            <h4>Top 50 Global</h4>
+            <p>Spotify</p>
+        </div>
+
+        <i class="fa-regular fa-heart"></i>
+
+    </div>
+
+    <div class="player-center">
+
+        <div class="controls">
+
+            <img src="./assests/player_icon1.png" alt="">
+            <img src="./assests/player_icon2.png" alt="">
+            <img class="play" src="./assests/player_icon3.png" alt="">
+            <img src="./assests/player_icon4.png" alt="">
+            <img src="./assests/player_icon5.png" alt="">
+
+        </div>
+
+        <div class="progress">
+
+            <span>0:00</span>
+
+            <input type="range">
+
+            <span>3:15</span>
+
+        </div>
+
+    </div>
+
+    <div class="player-right">
+
+        <i class="fa-solid fa-list"></i>
+        <i class="fa-solid fa-computer"></i>
+        <i class="fa-solid fa-volume-high"></i>
+
+        <input type="range">
+
+    </div>
+
+</div>
+
+</body>
+</html>

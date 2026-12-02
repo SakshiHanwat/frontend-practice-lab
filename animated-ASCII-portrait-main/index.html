@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Animated ASCII Portrait</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    #loader { position: fixed; left: 50%; top: 50%; width: 34px; height: 34px; margin: -17px 0 0 -17px;
+      border: 2px solid rgba(255,255,255,.18); border-top-color: #e9e9e9; border-radius: 50%;
+      animation: spin .8s linear infinite; z-index: 6; }
+    #loader[hidden] { display: none; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+  </style>
+</head>
+<body>
+  <canvas id="portrait"></canvas>
+
+  <input id="picker" type="file" accept="image/*" hidden />
+
+  <div id="welcome" hidden>
+    <label class="button" for="picker">Choose a photo</label>
+  </div>
+
+  <label id="changeBtn" class="button" for="picker" hidden
+         style="position:fixed;top:14px;right:14px;margin:0;padding:6px 14px;font:12px ui-monospace,Menlo,monospace;color:#e9e9e9;z-index:5">Change photo</label>
+
+  <div id="loader" hidden></div>
+
+  <script src="portrait.js"></script>
+  <script src="animated-ascii.js"></script>
+</body>
+</html>
